@@ -3,11 +3,11 @@
 [`std::jthread`](https://en.cppreference.com/w/cpp/thread/jthread)s are C++ 20's flagship mechanism for [threading](threading.md). Unlike [OpenMP](openmp.md), adding them to a program means that the program is squarely parallel and must be compiled as such.
 
 > [!NOTE]
-> You have previously benefitted from having multiple threads because OpenMP programatically compiled your code to spawn threads and coordinate the aggregration of results.
+> You have previously benefitted from having multiple threads because OpenMP programmatically compiled your code to spawn threads and coordinate the aggregation of results.
 > 
 > In this section, we'll be stepping a level deeper in the complexities to manually implement threading.
 > 
-> This will require manual coordination of thread executation which does expose more manual control in situations where:
+> This will require manual coordination of thread execution which does expose more manual control in situations where:
 > 1. OpenMP is not available or
 > 2. more fine-tuned approaches are necessary
 
@@ -133,7 +133,7 @@ int main() {
 
 ### C++ Mutexes and Semaphores
 
-[`std::mutex`](https://en.cppreference.com/w/cpp/thread/mutex) and [`std::counting_semaphore`](https://en.cppreference.com/w/cpp/thread/counting_semaphore) provide [mutexes and sempahores](threading.md#mutexes-and-semaphores) in C++. It's best to [use](#using-c-threads) [`std::unique_lock`](https://en.cppreference.com/w/cpp/thread/unique_lock) and [`std::lock_guard`](https://en.cppreference.com/w/cpp/thread/lock_guard) rather than locking and unlocking mutexes manually.
+[`std::mutex`](https://en.cppreference.com/w/cpp/thread/mutex) and [`std::counting_semaphore`](https://en.cppreference.com/w/cpp/thread/counting_semaphore) provide [mutexes and semaphores](threading.md#mutexes-and-semaphores) in C++. It's best to [use](#using-c-threads) [`std::unique_lock`](https://en.cppreference.com/w/cpp/thread/unique_lock) and [`std::lock_guard`](https://en.cppreference.com/w/cpp/thread/lock_guard) rather than locking and unlocking mutexes manually.
 
 ### C++ Condition Variables
 

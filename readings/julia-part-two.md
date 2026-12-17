@@ -35,7 +35,7 @@ julia> arr .= add_1.(arr);
 julia> print(arr)
 [2, 3, 4]
 ```
-Using just `=` would cause a copy of the results to be saved to `arr` whereas `.=` modifies the elements of `arr` in place. Thus, `.=` is more memory efficient. The `.` in `add_1.(arr)` is needed in either case to indicate it's taking an element of `arr` as an argument. If you find yourself doing mutliple `.` operations on a single line, the `@.` operator can be especially useful as it will apply `.` to all operations. For example, the above becomes
+Using just `=` would cause a copy of the results to be saved to `arr` whereas `.=` modifies the elements of `arr` in place. Thus, `.=` is more memory efficient. The `.` in `add_1.(arr)` is needed in either case to indicate it's taking an element of `arr` as an argument. If you find yourself doing multiple `.` operations on a single line, the `@.` operator can be especially useful as it will apply `.` to all operations. For example, the above becomes
 ```
 julia> @. arr = add_1(arr);
 ```

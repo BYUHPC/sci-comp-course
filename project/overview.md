@@ -65,7 +65,7 @@ Potential energy is the energy stored in the boundaries between adjacent cells, 
 
 $$P_{i,j;I,J} = \frac{\left( u_{i,j} - u_{I,J} \right)^2}{4}$$
 
-Here's how the total energy might be determined in [Julia](../programming-resources.md#julia) given `u` and `v`:
+Here's how the total energy might be determined in [Julia](../resources.md#julia) given `u` and `v`:
 
 ```julia
 function energy(u, v)
@@ -91,7 +91,7 @@ end
 
 ## Running the Simulation
 
-Your job is to determine an initial state (the specifics of which vary phase to phase), repeatedly step the simulation forward until total energy falls below an average of 0.001 per interior cell (i.e. **solve** the simulation), and do something with the resultant final state (again, the specifics vary by phase). Given damping coefficient `c`, time step `dt`, initial simulation time `t0`, initial displacement `u0`, and initial velocity `v0`, and functions [`step`](#moving-the-simulation-forward-in-time) and [`energy`](#stopping-criterion-energy) defined above, here is a Julia function that would solve the wave rectangle defined by `c`, `t0`, `u0`, and `v0` and return the changed elements of the final state.
+Your job is to determine an initial state (the specifics of which vary phase to phase), repeatedly step the simulation forward until total energy falls below an average of 0.001 per interior cell (i.e. **solve** the simulation), and do something with the resultant final state (again, the specifics vary by phase). Given damping coefficient `c`, time step `dt`, initial simulation time `t0`, initial displacement `u0`, and initial velocity `v0`, and functions [`step`](#moving-the-simulation-forward-in-time-with-the-leapfrog-algorithm) and [`energy`](#stopping-criterion-energy) defined above, here is a Julia function that would solve the wave rectangle defined by `c`, `t0`, `u0`, and `v0` and return the changed elements of the final state.
 
 ```julia
 function solve(u0, v0, t0, c, dt)
