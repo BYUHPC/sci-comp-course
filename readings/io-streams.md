@@ -11,7 +11,7 @@ Linux allows you to manipulate input and output streams (I/O streams). Input str
 | `stdout` | Normal output | 1 | Terminal |
 | `stderr` | Error output | 2 | Terminal |
 
-![A pipe labled 'stdin' connects a keyboard to `bionano_software.' To additional pipes are connected to the other side of `bionano_software`, one of which is named "stdout (1)" and the other "stderr (2)." Stdout connects to an image of a DNA strand, and stderr connects to an image of a caution sign."](../img/io-streams.png)
+![A pipe labeled 'stdin' connects a keyboard to `bionano_software.' Two additional pipes are connected to the other side of `bionano_software`, one of which is named "stdout (1)" and the other "stderr (2)." Stdout connects to an image of a DNA strand, and stderr connects to an image of a caution sign."](../img/io-streams.png)
 
 ## Redirects
 

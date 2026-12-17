@@ -15,7 +15,7 @@ $ echo $PATH
 # /bin -- not searched
 ```
 
-The executable may need to be linked to shared libraries at runtime. On GNU/Linux, this is actually quite common because shared libraries are usually the default. A shared library is an excutable file that contains pieces that lots of other executables use. For example, `libquadmath.so.0` contains quad-precision math functions that many computational programs require. Instead of each of these programs containing the functions they need (which would take up space and mean multiple headaches when `libquadmath` gets an update), they just link to `libquadmath.so.0`.
+The executable may need to be linked to shared libraries at runtime. On GNU/Linux, this is actually quite common because shared libraries are usually the default. A shared library is an executable file that contains pieces that lots of other executables use. For example, `libquadmath.so.0` contains quad-precision math functions that many computational programs require. Instead of each of these programs containing the functions they need (which would take up space and mean multiple headaches when `libquadmath` gets an update), they just link to `libquadmath.so.0`.
 
 There are paths like `/lib`, `/usr/lib`, `/lib64`, etc., that are searched for shared libraries by default. When you install software as root, usually the associated shared libraries are put in a default library path.
 
@@ -62,4 +62,4 @@ make install
 
 To modify `PATH` and any other environment variables required for your software to function on the supercomputer, take a look at our [Lmod documentation](https://rc.byu.edu/wiki/?id=Environment+Modules) (especially the "Make Your Own Modulefiles" section) to see how to make a modulefile.
 
-While we will not disuss them, many researchers also use [conda environments](https://rc.byu.edu/wiki/?id=Conda+Environments) or containers. Many HPC centers will not allow Docker containers due to security concerns, but will use software like Apptainer, Charliecloud, or Podman.
+While we will not discuss them, many researchers also use [conda environments](https://rc.byu.edu/wiki/?id=Conda+Environments) or containers. Many HPC centers will not allow Docker containers due to security concerns, but will use software like Apptainer, Charliecloud, or Podman.
